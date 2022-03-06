@@ -69,6 +69,7 @@ Pre-process
  - Traffic light projection
  - Camera selection
  - Image and cached lights sync
+
 Process
  - Rectify   — Provide the accurate traffic light bounding boxes
  - Recognize — Provide the color of each bounding box
