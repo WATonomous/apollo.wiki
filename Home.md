@@ -6,7 +6,7 @@ This wiki records changes made specifically for WATonomous.
 
 Code for the key functions of these modules (described below) is linked here
 
-<img width="1424" alt="Apollo3 5_perception_detail" src="https://user-images.githubusercontent.com/46700318/156948687-4d6acfaa-a609-431b-aded-7142230df835.png">
+<img width="866" alt="ModuleDiagram" src="https://user-images.githubusercontent.com/46700318/156948710-498741f2-c6ea-4afb-aca8-ed9310684448.png">
 
 ## Perception Module
 
@@ -15,7 +15,7 @@ Using cameras, LiDAR and RADAR, the obstacle submodule tracks obstacles and pred
 
 Inputs are: LiDAR data, RADAR data, camera data, camera and RADAR calibration, and velocity and angular velocity of vehicle.
 
-<img width="866" alt="ModuleDiagram" src="https://user-images.githubusercontent.com/46700318/156948710-498741f2-c6ea-4afb-aca8-ed9310684448.png">
+<img width="1424" alt="Apollo3 5_perception_detail" src="https://user-images.githubusercontent.com/46700318/156948687-4d6acfaa-a609-431b-aded-7142230df835.png">
 
 ### Obstacle Submodule
 
